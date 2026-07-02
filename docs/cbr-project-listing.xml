@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>CBR Courseware</title>
+<link>https://waga43.github.io/sitename/cbr-project-listing.html</link>
+<atom:link href="https://waga43.github.io/sitename/cbr-project-listing.xml" rel="self" type="application/rss+xml"/>
+<description>Courseware of the Centre for Biotechnology Research (CBR), Bayero University Kano (BUK)</description>
+<image>
+<url>https://waga43.github.io/sitename/assets/CBR_Logo.png</url>
+<title>CBR Courseware</title>
+<link>https://waga43.github.io/sitename/cbr-project-listing.html</link>
+<height>149</height>
+<width>144</width>
+</image>
+<generator>quarto-1.9.38</generator>
+<lastBuildDate>Thu, 02 Jul 2026 05:07:36 GMT</lastBuildDate>
+</channel>
+</rss>

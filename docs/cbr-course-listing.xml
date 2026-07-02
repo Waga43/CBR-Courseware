@@ -1,0 +1,625 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>CBR Courseware</title>
+<link>https://waga43.github.io/sitename/cbr-course-listing.html</link>
+<atom:link href="https://waga43.github.io/sitename/cbr-course-listing.xml" rel="self" type="application/rss+xml"/>
+<description>Courseware of the Centre for Biotechnology Research (CBR), Bayero University Kano (BUK)</description>
+<image>
+<url>https://waga43.github.io/sitename/assets/CBR_Logo.png</url>
+<title>CBR Courseware</title>
+<link>https://waga43.github.io/sitename/cbr-course-listing.html</link>
+<height>149</height>
+<width>144</width>
+</image>
+<generator>quarto-1.9.38</generator>
+<lastBuildDate>Fri, 26 Jun 2026 23:00:00 GMT</lastBuildDate>
+<item>
+  <title>Understanding the Different Types of Software Programs</title>
+  <dc:creator>A.B. Popoola</dc:creator>
+  <link>https://waga43.github.io/sitename/27-06-2026-Intro-1-Types-of-Software-Programs/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+
+<!-- # Types of Software Programs -->
+<section id="introduction" class="level2" data-number="1">
+<h2 data-number="1" class="anchored" data-anchor-id="introduction"><span class="header-section-number">1</span> Introduction</h2>
+<p>We all use software, or applications, or programs on our computers everyday. The computer will be almost useless without these software/applications/programs. Understanding what is meant by these terms will help us set a solid foundation to build upon in this course.</p>
+<p>Think of software like you think about the physical spaces in a courthouse or a law firm. You have a public library, a private consulting room, and a restaurant. They all provide information/service, but the <em>rules of entry</em> and <em>how you interact</em> with them are completely different.</p>
+<p>Software can be looked at in in two ways:</p>
+<ul>
+<li><strong>How you talk to it</strong> (the Interface) and</li>
+<li><strong>How you pay for it</strong> (the Business Model).</li>
+</ul>
+</section>
+<section id="module-objectives" class="level2" data-number="2">
+<h2 data-number="2" class="anchored" data-anchor-id="module-objectives"><span class="header-section-number">2</span> Module Objectives</h2>
+<p>By the end of this introductory module:</p>
+<ol type="1">
+<li>You will know the various types and examples of software models.</li>
+<li>You will know exactly which tool to grab for your workflow, considering your uses case, affordability, or client confidentiality versus a quick research sprint.</li>
+</ol>
+<hr>
+</section>
+<section id="how-do-you-talk-to-the-machine-gui-cli-and-web-apps" class="level2" data-number="3">
+<h2 data-number="3" class="anchored" data-anchor-id="how-do-you-talk-to-the-machine-gui-cli-and-web-apps"><span class="header-section-number">3</span> How do you talk to the machine? (GUI, CLI, and Web Apps)</h2>
+<p>Imagine you are directing a very literal, very fast secretary or paralegal.</p>
+<section id="gui-graphical-user-interface" class="level3" data-number="3.1">
+<h3 data-number="3.1" class="anchored" data-anchor-id="gui-graphical-user-interface"><span class="header-section-number">3.1</span> GUI (Graphical User Interface)</h3>
+<p>This is the popular <strong>“Point-and-Click”</strong> Software. This is what 99% of you use daily. It has buttons, icons, windows, and you use and interact with it via a computer mouse and keyboard. You <em>point</em> at a folder and <em>click</em> it to open.</p>
+<ul>
+<li><em>Legal Example:</em> <strong>Microsoft Word</strong>, your Windows or MacOS Computer folder or <strong>Adobe Acrobat</strong> PDF reader. You highlight text, click “Bold,” and it happens. You clcik on a speicif folder to see its contents using the “visual guide”. It’s intuitive.</li>
+</ul>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Tip
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>You don’t need to know how the engine works to drive the car.</p>
+</div>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="assets/927d698a2a2ae147b0b06054c5e0e094c4dfa62969dc4686da8784af4cdaa91e.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="My Computer"><img src="https://waga43.github.io/sitename/27-06-2026-Intro-1-Types-of-Software-Programs/assets/927d698a2a2ae147b0b06054c5e0e094c4dfa62969dc4686da8784af4cdaa91e.png" class="img-fluid figure-img" alt="My Computer"></a></p>
+<figcaption>My Computer</figcaption>
+</figure>
+</div>
+<p><img src="https://waga43.github.io/sitename/27-06-2026-Intro-1-Types-of-Software-Programs/assets/247ad24e9008a0f3292d0241df65855bbb216c696127d5ed675fd0ecd9be387c.png" class="img-fluid" alt="Foxit PDF Reader GUI"> <img src="https://waga43.github.io/sitename/27-06-2026-Intro-1-Types-of-Software-Programs/assets/03baade0e72133d68b5599e3385903cfd580d67bd4a33d4f773cfe23f0fb604a.png" class="img-fluid" alt="Microsoft Word GUI"></p>
+</section>
+<section id="cli-command-line-interface" class="level3" data-number="3.2">
+<h3 data-number="3.2" class="anchored" data-anchor-id="cli-command-line-interface"><span class="header-section-number">3.2</span> CLI (Command Line Interface)</h3>
+<p>This can be likened to <strong>“Dictation Typewriter”</strong>. This is the exact opposite of the GUI software. There are no pictures, no mouse — just a <strong>blank black screen</strong> where you type specific text commands. It looks ancient, like DOS from the 1980s.</p>
+<ul>
+<li><em>Why use it?</em> Because it is blindingly fast for bulk tasks. If I ask you to click 10,000 files to rename them, it takes all day. If I type one line of CLI code, it takes 2 seconds.</li>
+<li><em>Legal Example:</em> E-Discovery processing. If you need to rip text out of 50,000 PDFs to search for a specific date range, your IT team will use a CLI script to do it while you get your coffee.</li>
+</ul>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="assets/ad983a010698416d6d3a6c925bd7c5eef1c695504b1a1a412d89f26c29728dd4.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="The Command Line Interface"><img src="https://waga43.github.io/sitename/27-06-2026-Intro-1-Types-of-Software-Programs/assets/ad983a010698416d6d3a6c925bd7c5eef1c695504b1a1a412d89f26c29728dd4.png" class="img-fluid figure-img" alt="The Command Line Interface"></a></p>
+<figcaption>The Command Line Interface</figcaption>
+</figure>
+</div>
+</section>
+<section id="web-app" class="level3" data-number="3.3">
+<h3 data-number="3.3" class="anchored" data-anchor-id="web-app"><span class="header-section-number">3.3</span> Web App</h3>
+<p>This can be compared to the <strong>“Food Delivery Service”</strong>. This software does <em>not</em> live on your computer. It lives on a massive server <sup>1</sup> “in the cloud.” You access it purely through your browser (Google Chrome, Microsoft Edge, Mozilla Firefox). You don’t install anything, and you don’t use your computer’s processing power.</p>
+<ul>
+<li><p><em>Legal Example:</em> <strong>Clio</strong> or <strong>MyCase</strong> for practice management, or browser-based legal research like <strong>Westlaw Edge</strong>. You can log in from your office PC, your home Mac, or your iPad, and it looks exactly the same because the heavy lifting happens on the server, not your device.</p></li>
+<li><p><em>Other examples of web apps grouped based on their use cases include:</em></p>
+<ul>
+<li>Productivity &amp; Work:
+<ul>
+<li>Google Docs / Sheets: Create documents and spreadsheets together in real-time.</li>
+<li>Microsoft 365 Web: Use Word and Excel directly inside your browser.</li>
+<li>Canva: Design graphics, presentations, and videos without installing software.</li>
+<li>Trello / Asana: Manage projects, move tasks, and track team progress.</li>
+</ul></li>
+<li>Social Media &amp; Communication
+<ul>
+<li>Facebook / X (Twitter): Scroll feeds, post updates, and chat instantly.</li>
+<li>WhatsApp Web: Sync your phone to text from your computer screen.</li>
+<li>Slack / Microsoft Teams: Send workplace messages and join video calls.</li>
+</ul></li>
+<li>Entertainment &amp; Streaming
+<ul>
+<li>Netflix / YouTube: Stream videos and get personalized content recommendations.</li>
+<li>Spotify Web Player: Browse music playlists and control playback dynamically.</li>
+</ul></li>
+<li>E-Commerce &amp; Finance
+<ul>
+<li>Amazon: Search millions of items, track orders, and checkout.</li>
+<li>PayPal: Send money, view balances, and manage transaction history</li>
+</ul></li>
+</ul></li>
+</ul>
+<section id="what-makes-a-software-a-web-app" class="level4" data-number="3.3.1">
+<h4 data-number="3.3.1" class="anchored" data-anchor-id="what-makes-a-software-a-web-app"><span class="header-section-number">3.3.1</span> What Makes a Software a Web App?</h4>
+<p>A web app has the following features:</p>
+<ul>
+<li><p><strong>Dynamic Interaction</strong>: It takes your inputs, processes requests instantly, and updates e.g.&nbsp;Gmail updates your inbox dynamically using background data transfers (Ajax).</p></li>
+<li><p><strong>No Local Installation Needed</strong>: The core program runs on some remote servers rather than being installed directly onto your computer’s hard drive.</p></li>
+<li><p><strong>Cross-Platform Accessibility</strong>: Because it operates entirely inside a browser, it functions identically whether you open it on Windows, macOS, or Linux.</p></li>
+</ul>
+<hr>
+</section>
+</section>
+</section>
+<section id="who-owns-it-and-how-do-we-pay-foss-freemium-premium" class="level2" data-number="4">
+<h2 data-number="4" class="anchored" data-anchor-id="who-owns-it-and-how-do-we-pay-foss-freemium-premium"><span class="header-section-number">4</span> Who owns it, and how do we pay? (FOSS, Freemium, Premium)</h2>
+<p>Now, let’s look at the economics. If a software company is a landlord, how do they let you into their building?</p>
+<section id="foss-free-and-open-source-software" class="level3" data-number="4.1">
+<h3 data-number="4.1" class="anchored" data-anchor-id="foss-free-and-open-source-software"><span class="header-section-number">4.1</span> FOSS (Free and Open-Source Software)</h3>
+<p>Let’s get the acronym straight. The “Free” here means <em>Freedom</em>, not necessarily price (though it usually costs ₦0). With FOSS, the creator hands you the <strong>recipe</strong> (the source code). They say, “Here is the software. You can use it, copy it, study it, and even change it to fit your needs.<sup>2</sup> You can even give away your changed version.”</p>
+<ul>
+<li><em>The Catch:</em> If it breaks at 2 AM, you have to fix it yourself or hire a specialist. There is no customer service hotline.</li>
+<li><em>Legal AI Example:</em> <strong>Llama</strong> (Meta’s AI) or <strong>Mistral</strong>.<sup>3</sup> A tech-savvy law firm can download this AI, install it entirely on their own secure servers, and tweak it to look only at contract law. Because it’s on <em>your</em> server, no client data ever touches the public internet. Perfect for top-secret M&amp;A work.</li>
+<li><em>Other examples of FOSS grouped based on their use cases include:</em>
+<ul>
+<li>Operating Systems &amp; Infrastructure
+<ul>
+<li>Linux (Ubuntu, Debian, Fedora): The foundational open-source operating system powering millions of servers and PCs worldwide.</li>
+<li>Android: The mobile operating system framework managed by the Android Open Source Project (AOSP)</li>
+</ul></li>
+<li>Productivity &amp; Office
+<ul>
+<li>LibreOffice: A complete, drop-in replacement for Microsoft Office that includes Writer, Calc, and Impress.</li>
+<li>Thunderbird: A powerful, highly customizable email and calendar client developed by the community.</li>
+</ul></li>
+<li>Media &amp; Creative Tools
+<ul>
+<li>VLC Media Player: A versatile media player that plays almost any video or audio file format without extra codecs.</li>
+<li>Blender: A professional 3D computer graphics software used for animated films, visual effects, and video games.</li>
+<li>GIMP: The GNU Image Manipulation Program, which serves as a powerful open-source alternative to Adobe Photoshop.</li>
+<li>OBS Studio: The industry standard for video recording and live streaming to platforms like Twitch and YouTube.</li>
+<li>Audacity: A popular multi-track audio editor and recorder used heavily by podcasters and sound designers.</li>
+</ul></li>
+<li>Development &amp; Utilities
+<ul>
+<li>Visual Studio Code: A highly extensible code editor maintained by Microsoft alongside the open-source community.</li>
+<li>7-Zip: A lightweight file archiver with a high compression ratio for opening and creating ZIP or RAR files.</li>
+</ul></li>
+</ul></li>
+</ul>
+</section>
+<section id="freemium" class="level3" data-number="4.2">
+<h3 data-number="4.2" class="anchored" data-anchor-id="freemium"><span class="header-section-number">4.2</span> Freemium</h3>
+<p>This software model gives you a perfectly usable basic meal for <strong>₦0 forever</strong>. The bread and sachet (pure) water are free. However, if you want the meat, the bottled water and chilled can of coca-cola, with a priority seat or special prefereantial treatment, you have to pay a monthly subscription.</p>
+<ul>
+<li><em>The Catch:</em> The free version often limits your usage or adds a watermark.</li>
+<li><em>Legal AI Example:</em> <a href="https://chat.chatgpt.com"><strong>ChatGPT</strong></a> or <a href="https://chat.deepseek.com"><strong>DeepSeek</strong></a>. The free version is great for drafting a quick, generic email to a client. But the <strong>Premium</strong> version gives you advanced reasoning, the ability to upload a massive 500-page deposition and ask complex questions about it, and priority access during peak hours.</li>
+<li><em>Other examples:</em> <a href="https://grammarly.com"><strong>Grammarly</strong></a> (free spelling/paid clarity) or <a href="https://dropbox.com"><strong>Dropbox</strong></a> (free 2GB/paid 2TB).</li>
+</ul>
+</section>
+<section id="premium-proprietary" class="level3" data-number="4.3">
+<h3 data-number="4.3" class="anchored" data-anchor-id="premium-proprietary"><span class="header-section-number">4.3</span> Premium / Proprietary</h3>
+<p>This is the traditional “buy a license” model. The software is locked behind a paywall. You pay a hefty subscription or a one-time fee. Crucially, the <strong>recipe is a trade secret</strong> — you cannot see the code, and you cannot change it. You are renting a polished, heavily secured tool.</p>
+<ul>
+<li><em>The Catch:</em> You pay for reliability, customer support, and guaranteed uptime.</li>
+<li><em>Legal AI Example:</em> <a href="https://www.harvey.ai"><strong>Harvey AI</strong></a> or <a href="https://www.thomsonreuters.com/en/cocounsel"><strong>CoCounsel</strong></a> (built on GPT-4 but fine-tuned for law). Also, <strong>LexisNexis](<a href="https://www.lexisnexis.com/en-us/products/lexis-plus-protege.page" class="uri">https://www.lexisnexis.com/en-us/products/lexis-plus-protege.page</a>)</strong> and <a href="https://www.relativity.com/artificial-intelligence/"><strong>Relativity</strong></a> (for e-discovery).</li>
+</ul>
+<p>When you pay the premium, you aren’t just paying for the AI brain; you are paying for a <strong>strict data privacy contract (BAAs)</strong> <sup>4</sup>. The vendor legally promises they will not look at your data or use it to train their public models. In law, that piece of paper is worth more than the software itself.</p>
+<hr>
+</section>
+</section>
+<section id="the-million-naira-question-for-every-professional-which-do-i-choose-for-ai" class="level2" data-number="5">
+<h2 data-number="5" class="anchored" data-anchor-id="the-million-naira-question-for-every-professional-which-do-i-choose-for-ai"><span class="header-section-number">5</span> The Million Naira Question for Every Professional: Which do I choose for AI?</h2>
+<p>Here is where your legal brain needs to kick in. It all comes down to <strong>Confidentiality vs.&nbsp;Convenience</strong>:</p>
+<ol type="1">
+<li><p>If you are doing <strong>low-risk work</strong> (summarizing publicly available case law or drafting a generic onboarding letter), the <strong>Freemium</strong> web app is your best friend. It’s fast, cheap, and good enough.</p></li>
+<li><p>If you are handling <strong>highly sensitive client data</strong> (patent secrets, merger details), you have two safe choices:</p></li>
+</ol>
+<ul>
+<li><strong>Option A (The DIY route):</strong> Use a <strong>FOSS</strong> AI model installed on your own internal servers via a <strong>CLI</strong> (your IT team handles the coding). Data never leaves your building.</li>
+<li><strong>Option B (The Safe route):</strong> Pay for <strong>Premium</strong> proprietary software that gives you a nice <strong>GUI</strong> (point-and-click) and provides a signed legal contract guaranteeing data privacy.</li>
+</ul>
+</section>
+<section id="deployment-models-how-its-delivered" class="level2" data-number="6">
+<h2 data-number="6" class="anchored" data-anchor-id="deployment-models-how-its-delivered"><span class="header-section-number">6</span> Deployment Models (How it’s Delivered)</h2>
+<p>While not a strict “type” of software by function, the way software is delivered has become an important classification:</p>
+<ul>
+<li><strong>SaaS (Software as a Service):</strong> Accessible via internet subscription without installing anything locally (e.g., Gmail, Dropbox).</li>
+<li><strong>PaaS (Platform as a Service):</strong> Provides infrastructure for developers to build and deploy applications.</li>
+<li><strong>On-Premise:</strong> Installed directly on the user’s own servers or computers.</li>
+</ul>
+</section>
+<section id="conclusion" class="level2" data-number="7">
+<h2 data-number="7" class="anchored" data-anchor-id="conclusion"><span class="header-section-number">7</span> Conclusion</h2>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Important
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p><strong>Never</strong> put personal, privileged or confidential client information into a free, public Freemium web app unless you have <strong>read their terms of service down to the fine print</strong> — because often, <em>you</em> are the product, and your data is used to train their next update.</p>
+</div>
+</div>
+<p>In this course, whenever we discuss an AI tool, your first question won’t be <strong>“Is it smart?”</strong> It will be: <strong>“Is it FOSS, Freemium, or Premium? And do I talk to it via a web browser, a clickable app, or a scary black command line?”</strong></p>
+<p>Master those distinctions, and you master the ethics of tech in all fields and particularly in the practice of law.</p>
+<hr>
+<p><strong>Dr.&nbsp;Abdulwasiu Bamidele Popoola</strong></p>
+<p>Lead Course Facilitator,</p>
+<p>AI for Teaching &amp; Research,</p>
+<p>Centre for Biotechnology Research, Bayero University Kano</p>
+
+
+</section>
+
+
+<center>
+<p>
+© 2026, CBR, BUK. All rights reserved. <br>This website is licensed under a <a rel="license" href="https://creativecommons.org/licenses/by/4.0/deed.en">Creative Commons Attribution 4.0 International License</a>
+</p>
+</center><a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a><div id="quarto-appendix" class="default"><section id="footnotes" class="footnotes footnotes-end-of-document"><h2 class="anchored quarto-appendix-heading">Footnotes</h2>
+
+<ol>
+<li id="fn1"><p>Think of a <strong>server</strong> as a computer running 247/24 hours all day, all week, all year long, with constant uninterrupted electric power supply and internet access.↩︎</p></li>
+<li id="fn2"><p>Most individuals, groups or companies who develop FOSS public share the source code on public repositories such as <a href="https://github.com">Github</a>, where anyone can view and use it as they deem fit.↩︎</p></li>
+<li id="fn3"><p>These are popular examples of Large Language Models (LLM). You will learn more about this in later modules of this course.↩︎</p></li>
+<li id="fn4"><p>In legal contexts, BAA typically stands for Business Associate Agreement. It is a mandatory, legally binding contract in the United States required under the Health Insurance Portability and Accountability Act (HIPAA). A BAA governs how third-party vendors or partners—known as “business associates”—must access, use, and safeguard Protected Health Information (PHI) on behalf of a healthcare provider or insurer. In Nigerian legal and business contexts, BAA most commonly refers to the Business Facilitation (Miscellaneous Provisions) Act, 2022 (often called the BFA or sometimes referenced as the BFA/BAA in commercial circles). Passed as a critical “Ease of Doing Business” legislation, it amended several foundational corporate and regulatory laws in Nigeria to streamline operations, reduce red tape, and encourage foreign investment.↩︎</p></li>
+</ol>
+</section><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></div></div></section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@online{popoola2026,
+  author = {Popoola, A.B.},
+  publisher = {Bayero University Kano},
+  title = {Understanding the {Different} {Types} of {Software}
+    {Programs}},
+  volume = {1},
+  number = {1},
+  date = {2026-06-27},
+  url = {https://waga43.github.io/sitename/27-06-2026-Intro-1-Types-of-Software-Programs/},
+  langid = {en},
+  abstract = {We all use software, or applications, or programs on our
+    computers everyday. The computer will be almost useless without
+    these software/applications/programs. Understanding what is meant by
+    these terms will help us set a solid foundation to build upon in
+    this course.}
+}
+</code></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-popoola2026" class="csl-entry quarto-appendix-citeas">
+Popoola, A.B. 2026. <span>“Understanding the Different Types of Software
+Programs.”</span> Vol. 1. Centre for Biotechnology Research Course Work
+and Project, Bayero University Kano, June 27. <a href="https://waga43.github.io/sitename/27-06-2026-Intro-1-Types-of-Software-Programs/">https://waga43.github.io/sitename/27-06-2026-Intro-1-Types-of-Software-Programs/</a>.
+</div></div></section></div> ]]></description>
+  <category>cbr</category>
+  <category>project</category>
+  <category>workstation</category>
+  <category>software</category>
+  <category>productivity</category>
+  <guid>https://waga43.github.io/sitename/27-06-2026-Intro-1-Types-of-Software-Programs/</guid>
+  <pubDate>Fri, 26 Jun 2026 23:00:00 GMT</pubDate>
+  <media:content url="https://waga43.github.io/sitename/assets/CBR_Logo.png" medium="image" type="image/png" height="149" width="144"/>
+</item>
+<item>
+  <title>Setting up your Workstation for Optimal Performance, Efficiency and Increased Productivity</title>
+  <dc:creator>A.B. Popoola</dc:creator>
+  <link>https://waga43.github.io/sitename/23-06-2026-Setting-up-your-Station/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+
+<section id="introduction" class="level2">
+<h2 class="anchored" data-anchor-id="introduction">Introduction</h2>
+<p>Welcome to the Centre for Bioinformatics Research (CBR) workstation setup guide! This guide is designed to help you set up your workstation for optimal performance, efficiency, and productivity. By following these steps, you will ensure that your workstation is configured correctly and ready for your research and development tasks.</p>
+</section>
+<section id="list-of-software-applications-to-install" class="level2">
+<h2 class="anchored" data-anchor-id="list-of-software-applications-to-install">List of Software Applications to Install</h2>
+<p>To get started, you will need to install the following software applications on your workstation:</p>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Important
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Before getting started with the below software downloads and installation, first download and install a reliable download manager such as <a href="https://www.internetdownloadmanager.com/">Internet Download Manager | IDM</a> to manage your downloads efficiently. This will help you download large files and software packages without interruptions and ensure faster download speeds.</p>
+</div>
+</div>
+<ol type="1">
+<li><strong>Operating System</strong>: Ensure you have a compatible operating system installed (e.g., Windows, macOS, or Linux). Preferably a 64-bit architecture for better performance. If you have a computer/laptop, you can check the system type by following these steps:</li>
+</ol>
+<ul>
+<li><p>On Windows: Go to Settings &gt; System &gt; About and look for “System type.”</p></li>
+<li><p>On macOS: Click the Apple menu &gt; About This Mac and check the “Processor” section.</p></li>
+<li><p>On Linux: Open a terminal and run <code>uname -m</code> to check the architecture.</p></li>
+</ul>
+<ol type="1">
+<li><p><strong>Web Browser</strong>: Install a modern web browser such as Google Chrome, Mozilla Firefox, or Microsoft Edge for accessing online resources and tools.</p></li>
+<li><p><strong>Text Editor/IDE</strong>: Install a text editor such as <a href="https://notepad-plus-plus.org/downloads/">Notepad++</a>, and an integrated development environment (IDE) such as <a href="https://code.visualstudio.com/download?_exp_download=d53503e735">Visual Studio Code</a>, or <a href="https://posit.co/downloads/">RStudio</a> or <a href="https://posit.co/downloads/">Positron</a> for coding and scripting tasks.</p></li>
+<li><p><strong>Version Control System</strong>: Install Git for version control and collaboration on code projects. You can download it from <a href="https://git-scm.com/">git-scm.com</a>. In addition, download and install GitHub Desktop from <a href="https://desktop.github.com/">desktop.github.com</a> and also <a href="https://cli.github.com/">gh cli</a> to manage your repositories easily, and create a <a href="https://github.com">GitHub account</a> if you don’t have one already. This will allow you to collaborate with others and manage your code effectively.</p></li>
+<li><p><strong>Programming Languages</strong>: Install programming languages relevant to your work, such as Python, or R. Ensure you have the latest versions installed and configured properly. We will be using Python in this guide, so make sure to install it from <a href="https://www.python.org/downloads/">python.org</a>. You can also download and install <a href="https://cran.r-project.org/bin/windows/base/">R</a> for statistical computing and graphics.</p></li>
+<li><p>Download and install Quarto from <a href="https://quarto.org/docs/get-started/">quarto.org</a>. Quarto is a powerful tool for creating dynamic documents, reports, and presentations. It is popularly used for scientific and technical writing. It supports multiple programming languages and allows you to integrate code, text, and visualizations seamlessly.</p></li>
+<li><p><strong>Package Managers</strong>: Install package managers like pip (for Python) and conda (for Python and R) to manage libraries and dependencies easily. You can install pip by following the instructions on the <a href="https://pip.pypa.io/en/stable/installation/">official pip documentation</a>. For conda, you can download and install Anaconda from <a href="https://www.anaconda.com/products/distribution">anaconda.com</a>.</p></li>
+<li><p>Download and install Pandoc from <a href="https://pandoc.org/installing.html">pandoc.org</a>. Pandoc is a universal document converter that allows you to convert files between different formats, making it easier to share and publish your work.</p></li>
+<li><p>Download and install LaTeX from <a href="https://www.latex-project.org/get/">latex-project.org</a>. LaTeX is a typesetting system that is widely used for creating professional documents, especially in academia and research. It allows you to create high-quality PDFs and other document formats.</p></li>
+<li><p>Download and install a Markdown editor such as Typora from <a href="https://typora.io/">typora.io</a> and Obsidian from <a href="https://obsidian.md/">obsidian.md</a>. Markdown editors provide a simple and efficient way to write and format text using plain text syntax, making it easier to create documents, notes, and reports.</p></li>
+<li><p>Download and install a PDF reader such as Adobe Acrobat Reader from <a href="https://get.adobe.com/reader/">adobe.com</a> or Foxit Reader from <a href="https://www.foxitsoftware.com/pdf-reader/">foxitsoftware.com</a>. A PDF reader allows you to view, annotate, and manage PDF documents effectively. You can also download and install the free software called, PDFGear, from <a href="https://pdfgear.com/">pdfgear.com</a> for additional PDF management features.</p></li>
+<li><p>Download the Windows terminal from <a href="https://apps.microsoft.com/store/detail/windows-terminal/9N0DX20HK701">microsoft.com</a> to have a modern and powerful command-line interface for executing commands and managing your workstation efficiently.</p></li>
+<li><p>Download Ollama from <a href="https://ollama.com/">ollama.com</a> to access and run large language models (LLMs) locally on your workstation. Ollama provides a user-friendly interface for interacting with LLMs, allowing you to perform various natural language processing tasks and experiments.</p></li>
+<li><p>Download and install koofr from <a href="https://koofr.eu/">koofr.eu</a> to have a secure and reliable cloud storage solution for your files and data. Koofr allows you to store, sync, and share files across multiple devices, ensuring that your important data is always accessible and backed up.</p></li>
+<li><p>Download and install <a href="https://github.com/lencx/Noi/releases/tag/v1.1.0">Noi</a></p></li>
+</ol>
+</section>
+<section id="other-important-utility-softwares" class="level2">
+<h2 class="anchored" data-anchor-id="other-important-utility-softwares">Other Important Utility Softwares</h2>
+<p>To make you work efficienctly, you should also download tand istall the following softwares:</p>
+<ol type="1">
+<li>Clipboard manager such as <a href="https://sourceforge.net/projects/ditto-cp/">Ditto</a></li>
+<li>Image Snipping tools such as <a href="https://getsharex.com/">ShareX</a> or or <a href="https://flameshot.org/">Flameshot</a> or <a href="https://lightshot.net/">Lightshot</a> or <a href="https://getgreenshot.org/">Greenshot</a>.</li>
+<li>A file compression tool such as <a href="https://www.7-zip.org/">7-Zip</a> or <a href="https://www.win-rar.com/download.html">WinRAR</a> to manage compressed files effectively.</li>
+<li>A reference management software such as <a href="https://www.zotero.org/">Zotero</a> or <a href="https://www.mendeley.com/">Mendeley</a> to organize and cite your research sources efficiently. We will be making use of Zotero throughout this guide, so make sure to install it and set up your account. You can download Zotero from <a href="https://www.zotero.org/download/">zotero.org</a>.</li>
+<li>We will be installing various VS Code extensions during the setup process, so make sure to have a stable internet connection to download and install these extensions seamlessly.</li>
+</ol>
+<!-- :::: callout-warning -->
+</section>
+<section id="references" class="level2">
+<h2 class="anchored" data-anchor-id="references">References</h2>
+<div id="refs">
+
+</div>
+<!-- :::: -->
+
+
+</section>
+
+<center>
+<p>
+© 2026, CBR, BUK. All rights reserved. <br>This website is licensed under a <a rel="license" href="https://creativecommons.org/licenses/by/4.0/deed.en">Creative Commons Attribution 4.0 International License</a>
+</p>
+</center><a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a><div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@online{popoola2026,
+  author = {Popoola, A.B.},
+  title = {Setting up Your {Workstation} for {Optimal} {Performance,}
+    {Efficiency} and {Increased} {Productivity}},
+  date = {2026-06-23},
+  url = {https://waga43.github.io/sitename/23-06-2026-Setting-up-your-Station/},
+  langid = {en},
+  abstract = {This guide provides step-by-step instructions for setting
+    up your workstations.}
+}
+</code></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-popoola2026" class="csl-entry quarto-appendix-citeas">
+Popoola, A.B. 2026. <span>“Setting up Your Workstation for Optimal
+Performance, Efficiency and Increased Productivity.”</span> June 23. <a href="https://waga43.github.io/sitename/23-06-2026-Setting-up-your-Station/">https://waga43.github.io/sitename/23-06-2026-Setting-up-your-Station/</a>.
+</div></div></section></div> ]]></description>
+  <category>cbr</category>
+  <category>project</category>
+  <category>workstation</category>
+  <category>setup</category>
+  <category>productivity</category>
+  <guid>https://waga43.github.io/sitename/23-06-2026-Setting-up-your-Station/</guid>
+  <pubDate>Mon, 22 Jun 2026 23:00:00 GMT</pubDate>
+  <media:content url="https://waga43.github.io/sitename/assets/CBR_Logo.png" medium="image" type="image/png" height="149" width="144"/>
+</item>
+<item>
+  <title>AI for Teaching and Research</title>
+  <dc:creator>A.B. Popoola</dc:creator>
+  <link>https://waga43.github.io/sitename/09-06-2026-course-2/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+
+<section id="introduction" class="level2" data-number="1">
+<h2 data-number="1" class="anchored" data-anchor-id="introduction"><span class="header-section-number">1</span> Introduction</h2>
+<p>This post is the first in a series of lectures delivered to medical students as part of the Medical Research and Data Analysis Bootcamp, organised by the Federal University Dutse Medical Students Association (FUDUMSA)<span class="citation" data-cites="ryan2025">(Ryan et al. 2025)</span>.</p>
+<p>You are probably asking yourself: why do I need to know about statistics? Of what importance is statistics to me as a medical professional? I have always disliked mathematics, why should I be bothered to learn about statistics, and by extension mathematics? All these and many more are questions begging for answers. In the field of medicine, the results of most research are quantitative [<span class="citation" data-cites="banerjee_probability_2009">Banerjee et al. (2009)</span>]; someone who is statistically naive will most likely easily and without critical appraisal, make up his mind whether or not to accept the results of a particular study by merely looking at the figures. For example, if a study was conducted to ascertain the effectiveness of a new drug for the treatment of a particular disease, and the study revealed that 55 out of 100 patients were cured with the new drug compared with 45 out of the 100 on placebo, he/she will most likely believe or accept the superiority of the new drug over placebo drug.</p>
+<p>The truth is this: we cannot do without the knowledge of statistics and by extension basic maths. Statistics is seen every day of our lives - in the newspapers, on the internet, television, our smartphones, etc. You have heard or read about election polls results, research articles abstracts, house prices, income distributions across various professions and sub-specialities in medicine, etc. More importantly, you have heard about most of these reports making use of samples to arrive at their conclusions. Armed with the knowledge of statistics, you can critically appraise such information and decide if the conclusions made are valid or not, based on all the available evidence at your disposal. It is thus inevitable that you will need the knowledge of statistics, more so in this your chosen career path - MBBS. You will almost never have any cause to manually make any mathematical calculations in your data analytics process. A computer will do all the “mathematical hard-lifting” for you. However, you need to have a good understanding of the fundamentals concepts behind the output of the mathematical calculations carried out by your computer.</p>
+<p>There is so much to be said. However, we shall elaborate more on the importance and applications of the knowledge of statistics in, not only your daily life, but more importantly, your practice in the field of medicine. According to Alan Agresti &amp; Christine Franklin:</p>
+<div class="callout callout-style-simple callout-none no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p>“Statistics’ ultimate goal is translating data into knowledge”</p>
+</div>
+</div>
+</div>
+<p>The field of statistics is the science of learning from data. The knowledge of statistics helps you use the proper methods to collect the data, employ the correct analyses, and effectively present the results <span class="citation" data-cites="frost_introduction_2020">(Frost 2020)</span>. Any medical professional who wishes to remain stay up to date with the results of medical research needs to develop a statistical sense.</p>
+<p>For the results of a research to be valid, it must follow the appropriate processes. The statistical process begins even before the statistical data analysis process.</p>
+<p>For the outcome of a research study to be valid we must appreciate the fact that the results of a statistical test depend not only on the observed data but also on the choice of statistical model. The statistician doing analysis of the data has a choice between several tests depending on several factors such as type of model, assumptions, type of data, number of dependent and independent variables, etc. However, rather unfortunately, many medical research workers and even medical students conducting final year project research works, who know little about statistics, leave the statistical analysis to statisticians who know little about medicine; and the end result may well be a series of meaningless calculations. Such people find it difficult or even unable to defend their choice of statistical analysis and don’t understand the basic statistical concepts of the P-value, confidence intervals, etc they are reporting.</p>
+<p>This part of the bootcamp will be dedicated to introducing the basics of statistical analysis. We shall be getting ou hands dirty learning the very basics and this will serve as a building block to ultimately understanding the concepts and procedures we will be discussing subsequently.</p>
+</section>
+<section id="what-is-data-analysis" class="level2" data-number="2">
+<h2 data-number="2" class="anchored" data-anchor-id="what-is-data-analysis"><span class="header-section-number">2</span> What is Data Analysis</h2>
+<p>Data analysis is the process of examining data to draw meaningful conclusions, support decision-making, and identify trends or patterns. It involves the collection, analysis, interpretation, and presentation of data.</p>
+</section>
+<section id="types-of-statistics" class="level2" data-number="3">
+<h2 data-number="3" class="anchored" data-anchor-id="types-of-statistics"><span class="header-section-number">3</span> Types of Statistics</h2>
+<p>Basically there are two types of statistics:</p>
+<ul>
+<li>Descriptive statistics</li>
+<li>Inferential statistics.</li>
+</ul>
+<p>Descriptive statistics deals with the process of organizing, summarizing, and presenting data. We summarize data using two ways:</p>
+<ul>
+<li>Graphing (e.g.&nbsp;drawing a pie chart, bar chart or histogram)</li>
+<li>Using numbers (for example, finding an average).</li>
+</ul>
+<p>Inferential statistics deals with using probability, probability distributions and sampling to draw conclusions from sample data and applying such valid conclusions to a larger population, i.e.&nbsp;making inferences about a larger population from a smaller representative sample.</p>
+</section>
+<section id="theory-of-probability" class="level2" data-number="4">
+<h2 data-number="4" class="anchored" data-anchor-id="theory-of-probability"><span class="header-section-number">4</span> Theory of Probability</h2>
+<p>Probability is a numerical measure with values between 0 and 1, where 0 indicates impossibility, and 1 indicates certainty. It helps to quantify the likelihood or chance of a particular event occurring. Probability is a mathematical tool used to study randomness. For example, if you toss a fair coin with two sides (a head and a tail) once, the probability of having a head is 1/2 and the probability of having a tail is also 1/2. These outcomes (of a head or a tail) will increase with the number of times the coin is tossed. If you toss the same coin four times, the outcome may not be two heads and two tails - it may be three heads and 1 tail. If you toss the same coin 4,000 times, the outcomes will be close to half heads and half tails. Although the outcomes of a few repetitions are uncertain, there is a regular pattern of outcomes when there are many repetitions. If you flip a coin many times, about half the time you get heads and the other half you get tails. The general rule is this- as you flip the coin more and more, the ratio of heads to tails comes closer and closer to one. The probabilities only refer to what happens if you flip the coin many times. They do not say, for example, that if you flip a coin twice you will get one head and one tail, or that if you flip the coin 10 times you will get exactly 5 heads and 5 tails. What they do say is that as you flip the coin more and more, the ratio of heads to tails will become closer to one.</p>
+<p>Consider a situation where events are not equally likely. Assuming a certain football player taking penalty kicks hit the goal 75% - or 3/4 - of her kicks. This does not mean that every time he shoots 4 penal kicks he will score a hit exactly 3 times - rather, it means that if he shoots a very large number of penal kicks, say over the course of a whole season, he will hit the goal about 75% of time. When he shoots any one particular penal kick there are two possible events - he can hit the goal/score (denoted as H) with probability 3/4, or he can miss it (denoted as M) with probability 1/4. These probabilities may be written as: <code>P(H) = 3/4</code>, <code>P(M) = 1/4</code>.</p>
+<section id="anectodal-evidence" class="level3" data-number="4.1">
+<h3 data-number="4.1" class="anchored" data-anchor-id="anectodal-evidence"><span class="header-section-number">4.1</span> Anectodal Evidence</h3>
+<p>Anecdotal evidence is a story told by individuals. It comes in many forms that can range from personal product reviews or testimonials to word of mouth. Usually it is a review, testimony, or a short account, about the truth or effectiveness of a claim. A distinguishing feature of anecdotal evidence is that it focuses on individual results, is driven by emotion, and presented by individuals who are not subject area experts <span class="citation" data-cites="frost_introduction_2020">(Frost 2020)</span>.</p>
+<p>According to <span class="citation" data-cites="frost_introduction_2020">Frost (2020)</span>, the following are examples of anecdotal evidence:</p>
+<ul>
+<li><p>Wow! I took this supplement and lost a lot of weight! This pill must work!</p></li>
+<li><p>I know someone who smoked for decades, and it never produced any significant illness. Those claims about smoking are exaggerated!</p></li>
+</ul>
+<p>This anti-aging cream took years off. It must be the best<br>
+<br>
+</p>
+</section>
+</section>
+<section id="population-parameters-and-sample-statistics" class="level2" data-number="5">
+<h2 data-number="5" class="anchored" data-anchor-id="population-parameters-and-sample-statistics"><span class="header-section-number">5</span> Population parameters and Sample Statistics</h2>
+</section>
+<p>In statistics, we generally want to study a&nbsp;population. A population is a collection of persons, things, or objects you wish to study. To study the population, we select a representative sample. In sampling we select a portion/subset of the larger population (referred to as a sample) and study that portion (the sample) to gain information about the population.&nbsp;Parameters&nbsp;are numbers that describe a characteristic of the population.</p>
+<p>Studying an entire population is time-consuming and resource-intensive in terms of time, money, manpower, etc. As a result, we usually study only a subset of that population of interest.&nbsp;Taking a&nbsp;sample&nbsp;is a very practical technique to accomplish this. For example, if you wished to know the average score in the UTME (JAMB) exams for the year 2024, it would make sense to select a sample of students who sat for the JAMB exams and analyse their results to determine the average score. This average score can then be said to be the average score obtained by all students who sat for the year 2024 JAMB exams. In this example, the study population will be the entire students who sat for the JAMB exams in the year 2024. In presidential elections, opinion poll samples of 1,000–2,000 people are taken, because it would be near impossible to study the entire population of the country during the poll. The opinion poll is supposed to represent the views of the people in the entire country.</p>
+<p>From the information we collect in our sample, we can calculate a&nbsp;statistic. A statistic is a number that represents a property of the sample. Using the example of the JAMB exam above, when we calculate the average score of the students in the sample, that average is an example of a statistic (we commonly refer to it as a sample statistic). <strong>The statistic is an estimate of a population parameter.</strong></p>
+<p>A parameter is a numerical characteristic of the whole population that can be estimated by a statistic. We might know or may not know the population parameter. In situations such as results of a census, when the entire population is studied, we will know the population parameter. In situations when we don’t know this parameter, the sample statistics is used as a reliable estimate of the population parameter, provided some important pre-requisites are met. Using our JAMB exam example, the sample statistics we calculated can be used as an estimate of the average score of students in the 2024 JAMB exam. We refer to this average score as a population parameter.</p>
+<section id="references" class="level2" data-number="6">
+<h2 data-number="6" class="anchored" data-anchor-id="references"><span class="header-section-number">6</span> References</h2>
+<div id="refs" class="references csl-bib-body hanging-indent">
+<div id="ref-banerjee_probability_2009" class="csl-entry">
+Banerjee, A, Sl Jadhav, and Js Bhawalkar. 2009. <span>“Probability, Clinical Decision Making and Hypothesis Testing.”</span> <em>Industrial Psychiatry Journal</em> 18 (1): 64. <a href="https://doi.org/10.4103/0972-6748.57864">https://doi.org/10.4103/0972-6748.57864</a>.
+</div>
+<div id="ref-frost_introduction_2020" class="csl-entry">
+Frost, Jim. 2020. <em>Introduction to Statistics: An Intuitive Guide for Analyzing Data and Unlocking Discoveries</em>. Statistics by Jim Publishing.
+</div>
+<div id="ref-ryan2025" class="csl-entry">
+Ryan, Kimberly, Lidija McGrath, and Kathleen Brookfield. 2025. <span>“Hypertension Management in Pregnancy.”</span> <em>Annual Review of Medicine</em> 76 (Volume 76, 2025): 315–26. <a href="https://doi.org/10.1146/annurev-med-050423-085626">https://doi.org/10.1146/annurev-med-050423-085626</a>.
+</div>
+</div>
+
+
+</section>
+
+<center>
+<p>
+© 2026, CBR, BUK. All rights reserved. <br>This website is licensed under a <a rel="license" href="https://creativecommons.org/licenses/by/4.0/deed.en">Creative Commons Attribution 4.0 International License</a>
+</p>
+</center><a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a><div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></div></div></section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@online{popoola2026,
+  author = {Popoola, A.B.},
+  publisher = {Bayero University Kano},
+  title = {AI for {Teaching} and {Research}},
+  volume = {1},
+  number = {1},
+  date = {2026-06-12},
+  url = {https://waga43.github.io/sitename/09-06-2026-course-2/},
+  langid = {en}
+}
+</code></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-popoola2026" class="csl-entry quarto-appendix-citeas">
+Popoola, A.B. 2026. <span>“AI for Teaching and Research.”</span> Vol. 1.
+Centre for Biotechnology Research Course Work and Project, Bayero
+University Kano, June 12. <a href="https://waga43.github.io/sitename/09-06-2026-course-2/">https://waga43.github.io/sitename/09-06-2026-course-2/</a>.
+</div></div></section></div> ]]></description>
+  <guid>https://waga43.github.io/sitename/09-06-2026-course-2/</guid>
+  <pubDate>Fri, 12 Jun 2026 20:40:21 GMT</pubDate>
+  <media:content url="https://waga43.github.io/sitename/09-06-2026-course-2/images-week-1/june.png" medium="image" type="image/png" height="146" width="144"/>
+</item>
+<item>
+  <title>Statistics for Teaching and Research</title>
+  <dc:creator>A.B. Popoola</dc:creator>
+  <link>https://waga43.github.io/sitename/08-06-2026-course-1/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+
+<section id="introduction" class="level2" data-number="1">
+<h2 data-number="1" class="anchored" data-anchor-id="introduction"><span class="header-section-number">1</span> Introduction</h2>
+<p>This post is the first in a series of lectures delivered to medical students as part of the Medical Research and Data Analysis Bootcamp, organised by the Federal University Dutse Medical Students Association (FUDUMSA)<span class="citation" data-cites="ryan2025">(Ryan et al. 2025)</span>.</p>
+<p>You are probably asking yourself: why do I need to know about statistics? Of what importance is statistics to me as a medical professional? I have always disliked mathematics, why should I be bothered to learn about statistics, and by extension mathematics? All these and many more are questions begging for answers. In the field of medicine, the results of most research are quantitative <span class="citation" data-cites="banerjee_probability_2009">(Banerjee et al. 2009)</span>; someone who is statistically naive will most likely easily and without critical appraisal, make up his mind whether or not to accept the results of a particular study by merely looking at the figures. For example, if a study was conducted to ascertain the effectiveness of a new drug for the treatment of a particular disease, and the study revealed that 55 out of 100 patients were cured with the new drug compared with 45 out of the 100 on placebo, he/she will most likely believe or accept the superiority of the new drug over placebo drug.</p>
+<p>The truth is this: we cannot do without the knowledge of statistics and by extension basic maths. Statistics is seen every day of our lives - in the newspapers, on the internet, television, our smartphones, etc. You have heard or read about election polls results, research articles abstracts, house prices, income distributions across various professions and sub-specialities in medicine, etc. More importantly, you have heard about most of these reports making use of samples to arrive at their conclusions. Armed with the knowledge of statistics, you can critically appraise such information and decide if the conclusions made are valid or not, based on all the available evidence at your disposal. It is thus inevitable that you will need the knowledge of statistics, more so in this your chosen career path - MBBS. You will almost never have any cause to manually make any mathematical calculations in your data analytics process. A computer will do all the “mathematical hard-lifting” for you. However, you need to have a good understanding of the fundamentals concepts behind the output of the mathematical calculations carried out by your computer.</p>
+<p>There is so much to be said. However, we shall elaborate more on the importance and applications of the knowledge of statistics in, not only your daily life, but more importantly, your practice in the field of medicine. According to Alan Agresti &amp; Christine Franklin:</p>
+<div class="callout callout-style-simple callout-none no-icon">
+<div class="callout-body d-flex">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-body-container">
+<p>“Statistics’ ultimate goal is translating data into knowledge”</p>
+</div>
+</div>
+</div>
+<p>The field of statistics is the science of learning from data. The knowledge of statistics helps you use the proper methods to collect the data, employ the correct analyses, and effectively present the results <span class="citation" data-cites="frost_introduction_2020">(Frost 2020)</span>. Any medical professional who wishes to remain stay up to date with the results of medical research needs to develop a statistical sense.</p>
+<p>For the results of a research to be valid, it must follow the appropriate processes. The statistical process begins even before the statistical data analysis process.</p>
+<p>For the outcome of a research study to be valid we must appreciate the fact that the results of a statistical test depend not only on the observed data but also on the choice of statistical model. The statistician doing analysis of the data has a choice between several tests depending on several factors such as type of model, assumptions, type of data, number of dependent and independent variables, etc. However, rather unfortunately, many medical research workers and even medical students conducting final year project research works, who know little about statistics, leave the statistical analysis to statisticians who know little about medicine; and the end result may well be a series of meaningless calculations. Such people find it difficult or even unable to defend their choice of statistical analysis and don’t understand the basic statistical concepts of the P-value, confidence intervals, etc they are reporting.</p>
+<p>This part of the bootcamp will be dedicated to introducing the basics of statistical analysis. We shall be getting ou hands dirty learning the very basics and this will serve as a building block to ultimately understanding the concepts and procedures we will be discussing subsequently.</p>
+</section>
+<section id="what-is-data-analysis" class="level2" data-number="2">
+<h2 data-number="2" class="anchored" data-anchor-id="what-is-data-analysis"><span class="header-section-number">2</span> What is Data Analysis</h2>
+<p>Data analysis is the process of examining data to draw meaningful conclusions, support decision-making, and identify trends or patterns. It involves the collection, analysis, interpretation, and presentation of data.</p>
+</section>
+<section id="types-of-statistics" class="level2" data-number="3">
+<h2 data-number="3" class="anchored" data-anchor-id="types-of-statistics"><span class="header-section-number">3</span> Types of Statistics</h2>
+<p>Basically there are two types of statistics:</p>
+<ul>
+<li>Descriptive statistics</li>
+<li>Inferential statistics.</li>
+</ul>
+<p>Descriptive statistics deals with the process of organizing, summarizing, and presenting data. We summarize data using two ways:</p>
+<ul>
+<li>Graphing (e.g.&nbsp;drawing a pie chart, bar chart or histogram)</li>
+<li>Using numbers (for example, finding an average).</li>
+</ul>
+<p>Inferential statistics deals with using probability, probability distributions and sampling to draw conclusions from sample data and applying such valid conclusions to a larger population, i.e.&nbsp;making inferences about a larger population from a smaller representative sample.</p>
+</section>
+<section id="theory-of-probability" class="level2" data-number="4">
+<h2 data-number="4" class="anchored" data-anchor-id="theory-of-probability"><span class="header-section-number">4</span> Theory of Probability</h2>
+<p>Probability is a numerical measure with values between 0 and 1, where 0 indicates impossibility, and 1 indicates certainty. It helps to quantify the likelihood or chance of a particular event occurring. Probability is a mathematical tool used to study randomness. For example, if you toss a fair coin with two sides (a head and a tail) once, the probability of having a head is 1/2 and the probability of having a tail is also 1/2. These outcomes (of a head or a tail) will increase with the number of times the coin is tossed. If you toss the same coin four times, the outcome may not be two heads and two tails - it may be three heads and 1 tail. If you toss the same coin 4,000 times, the outcomes will be close to half heads and half tails. Although the outcomes of a few repetitions are uncertain, there is a regular pattern of outcomes when there are many repetitions. If you flip a coin many times, about half the time you get heads and the other half you get tails. The general rule is this- as you flip the coin more and more, the ratio of heads to tails comes closer and closer to one. The probabilities only refer to what happens if you flip the coin many times. They do not say, for example, that if you flip a coin twice you will get one head and one tail, or that if you flip the coin 10 times you will get exactly 5 heads and 5 tails. What they do say is that as you flip the coin more and more, the ratio of heads to tails will become closer to one.</p>
+<p>Consider a situation where events are not equally likely. Assuming a certain football player taking penalty kicks hit the goal 75% - or 3/4 - of her kicks. This does not mean that every time he shoots 4 penal kicks he will score a hit exactly 3 times - rather, it means that if he shoots a very large number of penal kicks, say over the course of a whole season, he will hit the goal about 75% of time. When he shoots any one particular penal kick there are two possible events - he can hit the goal/score (denoted as H) with probability 3/4, or he can miss it (denoted as M) with probability 1/4. These probabilities may be written as: <code>P(H) = 3/4</code>, <code>P(M) = 1/4</code>.</p>
+<section id="anectodal-evidence" class="level3" data-number="4.1">
+<h3 data-number="4.1" class="anchored" data-anchor-id="anectodal-evidence"><span class="header-section-number">4.1</span> Anectodal Evidence</h3>
+<p>Anecdotal evidence is a story told by individuals. It comes in many forms that can range from personal product reviews or testimonials to word of mouth. Usually it is a review, testimony, or a short account, about the truth or effectiveness of a claim. A distinguishing feature of anecdotal evidence is that it focuses on individual results, is driven by emotion, and presented by individuals who are not subject area experts <span class="citation" data-cites="frost_introduction_2020">(Frost 2020)</span>.</p>
+<p>According to <span class="citation" data-cites="frost_introduction_2020">Frost (2020)</span>, the following are examples of anecdotal evidence:</p>
+<ul>
+<li><p>Wow! I took this supplement and lost a lot of weight! This pill must work!</p></li>
+<li><p>I know someone who smoked for decades, and it never produced any significant illness. Those claims about smoking are exaggerated!</p></li>
+</ul>
+<p>This anti-aging cream took years off. It must be the best<br>
+<br>
+</p>
+</section>
+</section>
+<section id="population-parameters-and-sample-statistics" class="level2" data-number="5">
+<h2 data-number="5" class="anchored" data-anchor-id="population-parameters-and-sample-statistics"><span class="header-section-number">5</span> Population parameters and Sample Statistics</h2>
+</section>
+<p>In statistics, we generally want to study a&nbsp;population. A population is a collection of persons, things, or objects you wish to study. To study the population, we select a representative sample. In sampling we select a portion/subset of the larger population (referred to as a sample) and study that portion (the sample) to gain information about the population.&nbsp;Parameters&nbsp;are numbers that describe a characteristic of the population.</p>
+<p>Studying an entire population is time-consuming and resource-intensive in terms of time, money, manpower, etc. As a result, we usually study only a subset of that population of interest.&nbsp;Taking a&nbsp;sample&nbsp;is a very practical technique to accomplish this. For example, if you wished to know the average score in the UTME (JAMB) exams for the year 2024, it would make sense to select a sample of students who sat for the JAMB exams and analyse their results to determine the average score. This average score can then be said to be the average score obtained by all students who sat for the year 2024 JAMB exams. In this example, the study population will be the entire students who sat for the JAMB exams in the year 2024. In presidential elections, opinion poll samples of 1,000–2,000 people are taken, because it would be near impossible to study the entire population of the country during the poll. The opinion poll is supposed to represent the views of the people in the entire country.</p>
+<p>From the information we collect in our sample, we can calculate a&nbsp;statistic. A statistic is a number that represents a property of the sample. Using the example of the JAMB exam above, when we calculate the average score of the students in the sample, that average is an example of a statistic (we commonly refer to it as a sample statistic). <strong>The statistic is an estimate of a population parameter.</strong></p>
+<p>A parameter is a numerical characteristic of the whole population that can be estimated by a statistic. We might know or may not know the population parameter. In situations such as results of a census, when the entire population is studied, we will know the population parameter. In situations when we don’t know this parameter, the sample statistics is used as a reliable estimate of the population parameter, provided some important pre-requisites are met. Using our JAMB exam example, the sample statistics we calculated can be used as an estimate of the average score of students in the 2024 JAMB exam. We refer to this average score as a population parameter.</p>
+<section id="references" class="level2" data-number="6">
+<h2 data-number="6" class="anchored" data-anchor-id="references"><span class="header-section-number">6</span> References</h2>
+<div id="refs" class="references csl-bib-body hanging-indent">
+<div id="ref-banerjee_probability_2009" class="csl-entry">
+Banerjee, A, Sl Jadhav, and Js Bhawalkar. 2009. <span>“Probability, Clinical Decision Making and Hypothesis Testing.”</span> <em>Industrial Psychiatry Journal</em> 18 (1): 64. <a href="https://doi.org/10.4103/0972-6748.57864">https://doi.org/10.4103/0972-6748.57864</a>.
+</div>
+<div id="ref-frost_introduction_2020" class="csl-entry">
+Frost, Jim. 2020. <em>Introduction to Statistics: An Intuitive Guide for Analyzing Data and Unlocking Discoveries</em>. Statistics by Jim Publishing.
+</div>
+<div id="ref-ryan2025" class="csl-entry">
+Ryan, Kimberly, Lidija McGrath, and Kathleen Brookfield. 2025. <span>“Hypertension Management in Pregnancy.”</span> <em>Annual Review of Medicine</em> 76 (Volume 76, 2025): 315–26. <a href="https://doi.org/10.1146/annurev-med-050423-085626">https://doi.org/10.1146/annurev-med-050423-085626</a>.
+</div>
+</div>
+
+
+</section>
+
+<center>
+<p>
+© 2026, CBR, BUK. All rights reserved. <br>This website is licensed under a <a rel="license" href="https://creativecommons.org/licenses/by/4.0/deed.en">Creative Commons Attribution 4.0 International License</a>
+</p>
+</center><a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a><div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-reuse"><h2 class="anchored quarto-appendix-heading">Reuse</h2><div class="quarto-appendix-contents"><div><a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></div></div></section><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@online{popoola2026,
+  author = {Popoola, A.B.},
+  publisher = {Bayero University Kano},
+  title = {Statistics for {Teaching} and {Research}},
+  volume = {1},
+  number = {1},
+  date = {2026-06-12},
+  url = {https://waga43.github.io/sitename/08-06-2026-course-1/},
+  langid = {en},
+  abstract = {This post provides a bird’s eye view of the important
+    conceptsin statistics. Note that there may be errors in this draft.
+    It is provided just to demonstrate the use of Quarto manuscript
+    writing. The final version will be provided in the final draft.}
+}
+</code></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-popoola2026" class="csl-entry quarto-appendix-citeas">
+Popoola, A.B. 2026. <span>“Statistics for Teaching and Research.”</span>
+Vol. 1. Centre for Biotechnology Research Course Work and Project,
+Bayero University Kano, June 12. <a href="https://waga43.github.io/sitename/08-06-2026-course-1/">https://waga43.github.io/sitename/08-06-2026-course-1/</a>.
+</div></div></section></div> ]]></description>
+  <guid>https://waga43.github.io/sitename/08-06-2026-course-1/</guid>
+  <pubDate>Fri, 12 Jun 2026 20:28:52 GMT</pubDate>
+  <media:content url="https://waga43.github.io/sitename/08-06-2026-course-1/images-week-1/5.jpg" medium="image" type="image/jpeg"/>
+</item>
+</channel>
+</rss>
